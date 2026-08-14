@@ -28,17 +28,17 @@ PUBLIC_WEBHOOK_URL = os.environ.get(
 
 # --- Configuration (Use environment variables in production) ---
 # Retrieve your Gemini Key from Google AI Studio
-GEMINI_API_KEY = os.environ.get(
-    "GEMINI_API_KEY", "AQ.Ab8RN6LLYYEG1ln1TUjv026lFQecOgOOr2DTWOaRSCdiMzplEw")
-# Get these from your Meta Developer Dashboard
-WHATSAPP_TOKEN = os.environ.get(
-    "WHATSAPP_TOKEN", "EAAN7sMCJRMABR7JSC2kt8rSmvgCs11ryzcofNrmte1LgUy2woZAt8x6o3mmf3tJyCo1cDUle0qkx3AWjgQpPjGLnIvBGAZBmYZCNAkyF6t01Af2nZCgALKAKjOkQRpvfpmck4AwYnLuueaHm1NZAE1CZAIZAZAnIXrjJpE0fjURpPjEbJDt27QEBN0SVt1K7uGsAsgZDZD")
-PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID", "1185477511313850")
-# A secret string you invent to verify your webhook with Meta
-VERIFY_TOKEN = os.environ.get("VERIFY_TOKEN", "my_secure_verify_token_123")
+# GEMINI_API_KEY = os.environ.get(
+#     "GEMINI_API_KEY", "")
+# # Get these from your Meta Developer Dashboard
+# WHATSAPP_TOKEN = os.environ.get(
+#     "WHATSAPP_TOKEN", "")
+# PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID", "")
+# # A secret string you invent to verify your webhook with Meta
+# VERIFY_TOKEN = os.environ.get("VERIFY_TOKEN", "")
 
-# Initialize the new Google GenAI client
-ai_client = genai.Client(api_key=GEMINI_API_KEY)
+# # Initialize the new Google GenAI client
+# ai_client = genai.Client(api_key=GEMINI_API_KEY)
 
 # Crude in-memory storage for active chat sessions mapped to phone numbers
 # In production, replace this with Redis or a database.
