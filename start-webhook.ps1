@@ -11,7 +11,7 @@
 
 param(
     # Must match a domain reserved in your ngrok account
-    [string]$NgrokDomain = "skyward-moocher-negligent.ngrok-free.dev",
+    [string]$NgrokDomain = "",
     [int]$Port = 8000
 )
 
@@ -49,7 +49,7 @@ Write-Host "=== WhatsApp webhook tunnel ===" -ForegroundColor Cyan
 Write-Host "Dashboard (open in browser): http://localhost:$Port/" -ForegroundColor Green
 Write-Host "Do NOT use http://0.0.0.0:$Port/ in a browser (invalid address)." -ForegroundColor Yellow
 Write-Host "Fixed callback URL : $WebhookUrl"
-Write-Host "Verify token       : my_secure_verify_token_123"
+Write-Host "Verify token       : "
 Write-Host "API health check   : http://localhost:$Port/api/health"
 Write-Host "ngrok inspector    : http://127.0.0.1:4040"
 Write-Host ""
